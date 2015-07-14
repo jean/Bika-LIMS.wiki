@@ -1,4 +1,4 @@
-You are here: [Home](https://github.com/bikalabs/Bika-LIMS/wiki) · Bika LIMS Developer Guidelines
+You are here: [[Home]] · Bika LIMS Developer Guidelines
 ***
 ### Table of Contents
 1. [Introduction](#introduction)
